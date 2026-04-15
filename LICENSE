@@ -1,0 +1,106 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+MedScribe — AI-Powered Multilingual Medical Transcription & HMS Integration
+
+Copyright (c) 2026 Navnit (GitHub: ninjacode911). All rights reserved.
+
+================================================================================
+
+NOTICE
+
+This repository contains only a public description, screenshots, and marketing
+material for MedScribe, a commercial, proprietary software system. The
+underlying source code, architecture diagrams, correction dictionaries, prompt
+templates, resampler implementation, extraction schemas, integration
+connectors, and all associated design artefacts ("the Software") are held
+exclusively by the copyright holder and are NOT distributed in this
+repository.
+
+================================================================================
+
+TERMS
+
+1. NO LICENSE GRANTED
+   Nothing in this repository, including but not limited to the README,
+   screenshots, feature descriptions, architectural summaries, or any other
+   content, grants you any license, right, title, or interest — express or
+   implied — to the Software, its source code, its algorithms, its design, or
+   any trade secrets, know-how, or confidential information relating to it.
+
+2. PROHIBITED USES
+   You may NOT, without the prior written permission of the copyright holder:
+
+   (a) copy, reproduce, republish, upload, post, transmit, or distribute in
+       any form or by any means any portion of the Software;
+
+   (b) create derivative works based on the Software, its architecture, its
+       correction dictionaries, its prompt templates, its resampler logic,
+       its extraction schemas, or any component thereof;
+
+   (c) reverse engineer, decompile, disassemble, or attempt to derive the
+       source code, underlying ideas, algorithms, file formats, or
+       interfaces of the Software from the screenshots, documentation, or
+       any other materials in this repository;
+
+   (d) use the content of this repository — including the feature list,
+       architecture description, correction-rule examples, or specialty
+       vocabulary lists — to develop, train, or improve a competing product;
+
+   (e) use the name "MedScribe", the accompanying logos, or any confusingly
+       similar marks in a manner that suggests endorsement, affiliation, or
+       origin from the copyright holder;
+
+   (f) remove, alter, or obscure any proprietary notices on this repository
+       or any materials derived from it.
+
+3. SCREENSHOTS AND DESCRIPTIVE CONTENT
+   The screenshots contained in docs/screenshots/ and the textual
+   descriptions in README.md are published for the sole purpose of
+   demonstrating capability to prospective clients, partners, and employers.
+   Permission to view them does not constitute permission to reuse, republish,
+   or adapt them. Any reproduction requires the prior written consent of the
+   copyright holder.
+
+4. COMMERCIAL DEPLOYMENT
+   Commercial deployments of the Software — including use by clinics,
+   hospital groups, HMS vendors, and medtech organisations — are available
+   under separate, negotiated license agreements with the copyright holder.
+   Enquiries via the contact method listed in README.md.
+
+5. NO WARRANTY
+   The content of this repository is provided "AS IS", without warranty of
+   any kind, express or implied, including but not limited to the warranties
+   of merchantability, fitness for a particular purpose, and
+   non-infringement. The copyright holder makes no representation that the
+   feature list, architectural descriptions, or performance figures contained
+   herein apply to any particular deployment.
+
+6. LIMITATION OF LIABILITY
+   In no event shall the copyright holder be liable for any claim, damages,
+   or other liability, whether in an action of contract, tort, or otherwise,
+   arising from, out of, or in connection with the content of this
+   repository or its use.
+
+7. ENFORCEMENT
+   The copyright holder reserves the right to pursue all available legal
+   remedies — including injunctive relief, damages, and legal fees — against
+   any party that violates these terms.
+
+8. GOVERNING LAW
+   These terms are governed by the laws of India. Any dispute arising from
+   this license shall be subject to the exclusive jurisdiction of the courts
+   located in the copyright holder's principal place of residence.
+
+================================================================================
+
+CONTACT
+
+For licensing enquiries, commercial deployment discussions, or permission
+requests, contact the copyright holder via GitHub:
+
+    https://github.com/ninjacode911
+
+All other unsolicited use of the materials in this repository is expressly
+forbidden.
+
+================================================================================
